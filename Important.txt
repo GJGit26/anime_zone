@@ -1,0 +1,9 @@
+,
+   "": {
+    "title": "",
+    "genre": "",
+    "description": "",
+    "image": "",
+    "rating": "",
+    "episodes": 12
+}

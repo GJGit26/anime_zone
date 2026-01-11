@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime_one Downloader</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-8 py-4 bg-black/70 backdrop-blur-md fixed w-full z-50">
+    <h1 class="text-2xl font-bold text-red-500">Anime_One Downloader</h1>
+    <ul class="hidden md:flex space-x-8 text-sm font-medium">
+      <li class="hover:text-red-500 cursor-pointer">Home</li>
+      <a href="anime_navigation.html"><li class="hover:text-red-500 cursor-pointer">Anime</li></a>
+      <li class="hover:text-red-500 cursor-pointer">Series</li>
+      <li class="hover:text-red-500 cursor-pointer">Trending</li>
+    </ul>
+    <button class="bg-red-500 px-5 py-2 rounded-full text-sm hover:bg-red-600">Sign In</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="h-screen bg-[url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4')] bg-cover bg-center relative">
+    <div class="absolute inset-0 bg-black/70"></div>
+    <div class="relative z-10 flex flex-col justify-center h-full px-8 md:px-20 max-w-3xl">
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">Unlimited Animes,<br>TV Shows & More</h2>
+      <p class="text-gray-300 mb-6">Watch anywhere. Cancel anytime. Discover the latest blockbusters and classics.</p>
+      <div class="flex space-x-4">
+        <button class="bg-red-500 px-6 py-3 rounded-lg font-semibold hover:bg-red-600">▶ Play</button>
+        <button class="bg-gray-800 px-6 py-3 rounded-lg font-semibold hover:bg-gray-700">More Info</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Movies Section -->
+  <section class="px-8 md:px-20 py-16">
+    <h3 class="text-2xl font-bold mb-8">Popular Animes</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+      <!-- Movie Card -->
+      <div class="group relative overflow-hidden rounded-xl">
+        <img src="https://imgs.search.brave.com/A7AUM53lPYDAawdXtoYpsMdcW537tcqB93bHg3iNyJA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzg0LzA4/LzU1Lzg0MDg1NWE0/Zjg0NWQyMDM5ODI4/ZjRmNmQzNjNkOTI5/LmpwZw" class="w-full h-70 object-cover group-hover:scale-110 transition" />
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+        <a href="Anime_hero.html"><p class="font-semibold">Hero level Anime</p></a>  
+        </div>
+      </div>
+
+      <div class="group relative overflow-hidden rounded-xl">
+        <img src="https://imgs.search.brave.com/AOq8JrFit3dvSgLkg-GkhUww8zk_h2Om1GDEUpmdVqI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL3Ro/dW1icy9pbWFnZXMv/Zy9ZUTRBQWVTdzVR/eG9mY3ROL3MtbDk2/MC53ZWJw" class="w-full h-70 object-cover group-hover:scale-110 transition" />
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+          <a href="Legit_anime.html"> <p class="font-semibold">Legit Anime</p></a> 
+        </div>
+      </div>
+
+      <div class="group relative overflow-hidden rounded-xl">
+        <img src="https://imgs.search.brave.com/Mpfbe_phpGI6NUEPEHp-SyeqoTC20Zc_oGX8Mpw25pc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzliL2Y4/LzRmLzliZjg0ZjU0/OTIxYzVmOWVjN2Qw/OGI4NWFiZWUwOWQ3/LmpwZw" class="w-full h-70 object-cover group-hover:scale-110 transition" />
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+          <a href="TV_shows.html"> <p class="font-semibold">TV Shows
+
+          </p></a> 
+        </div>
+      </div>
+
+      <div class="group relative overflow-hidden rounded-xl">
+        <img src="https://imgs.search.brave.com/MJZLEpWTZzs8hiGsRP4N6ZlvW5aJ4UTNTwGQjM_jdu4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjFuZ1ZKVXBRNkwu/anBn" class="w-full h-70 object-cover group-hover:scale-110 transition" />
+        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+          <a href="anime_Mystery.html"> <p class="font-semibold">Mystery Anime</p></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black px-8 md:px-20 py-10 text-gray-400">
+    <div class="grid md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="text-red-500 font-bold mb-2">Anime_One Downloader</h4>
+        <p class="text-sm">Your ultimate destination for Anime and TV Series.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Quick Links</h4>
+        <ul class="text-sm space-y-1">
+          <li>Home</li>
+          <li>Animes</li>
+          <li>Series</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-2">Follow Us</h4>
+        <p class="text-sm">Instagram • Twitter • YouTube</p>
+      </div>
+    </div>
+    <p class="text-center text-xs mt-8">© 2026 CineVerse. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

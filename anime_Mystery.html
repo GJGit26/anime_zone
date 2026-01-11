@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime_One | Hero_Level</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+
+  <!-- Hero Section -->
+  <section class="h-screen bg-[url('https://images.unsplash.com/photo-1541562232579-512a21360020')] bg-cover bg-center relative">
+    <div class="absolute inset-0 bg-black/70"></div>
+
+    <!-- Navbar (Optional for Hero Page) -->
+    <nav class="absolute top-0 left-0 w-full flex items-center justify-between px-8 py-4 bg-black/40 backdrop-blur-md z-50">
+      <h1 class="text-2xl font-bold text-red-500">Anime_One</h1>
+      <ul class="hidden md:flex space-x-8 text-sm font-medium">
+        <li class="hover:text-red-500 cursor-pointer">Home</li>
+        <li class="hover:text-red-500 cursor-pointer">Anime</li>
+        <li class="hover:text-red-500 cursor-pointer">Trending</li>
+      </ul>
+      <button class="bg-red-500 px-5 py-2 rounded-full text-sm hover:bg-red-600">Sign In</button>
+    </nav>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 flex flex-col justify-center h-full px-8 md:px-20 max-w-3xl">
+      <span class="text-red-500 uppercase tracking-widest mb-3">Anime Streaming & Download</span>
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">
+        Watch Your <br />Favorite Anime
+      </h2>
+      <p class="text-gray-300 mb-6">
+        Stream and download high-quality anime episodes anytime, anywhere. Sub & Dub available.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <button class="bg-red-500 px-7 py-3 rounded-lg font-semibold hover:bg-red-600">▶ Watch Now</button>
+        <button class="bg-gray-800 px-7 py-3 rounded-lg font-semibold hover:bg-gray-700">Download</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
